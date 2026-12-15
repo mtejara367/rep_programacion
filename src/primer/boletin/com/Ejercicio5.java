@@ -8,11 +8,11 @@ public class Ejercicio5 {
 		int num_1 = sc.nextInt();
 		System.out.println("Inserte el segundo valor: ");
 		int num_2 = sc.nextInt();
-		int total;
+		int total = 0;
 		for (int i=0; i<num_2; i++ ) {
-			 total = num_1 + num_1;
-			System.out.println(num_1);
+			total = total + num_1;
 		}
+		System.out.println(total);
 		sc.close();
 	}
 }
