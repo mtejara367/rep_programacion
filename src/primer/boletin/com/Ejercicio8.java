@@ -15,7 +15,7 @@ public class Ejercicio8 {
 		for (int i=1; i<=mayor;i++) {
 			
 		}
-			
+			sc.close();
 	}
 
 }
