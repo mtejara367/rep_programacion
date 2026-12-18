@@ -8,14 +8,28 @@ public class Ejercicio8 {
 		int num_1 = sc.nextInt();
 		System.out.println("Introduce el segundo número");
 		int num_2 = sc.nextInt();
+
+		int mayor;
 		if (num_1 > num_2) {
-			int mayor=num_1;
-		} else if (num_2 > num_1);
-			int mayor=num_2;
-		for (int i=1; i<=mayor;i++) {
-			
+			mayor = num_1;
+		} else {
+			mayor = num_2;
 		}
-			sc.close();
+
+		boolean primosEntreSi = true;
+		for (int i = 2; i <= mayor; i++) {
+			if (num_1 % i == 0 && num_2 % i == 0) {
+				primosEntreSi = false;
+			}
+		}
+
+		if (primosEntreSi) {
+			System.out.println("Los números " + num_1 + " y " + num_2 + " son primos entre sí");
+		} else {
+			System.out.println("Los números " + num_1 + " y " + num_2 + " no son primos entre sí");
+		}
+
+		sc.close();
 	}
 
 }
